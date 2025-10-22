@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>联系方式 - 任建峰博士</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <h2 data-en="Dr. Jeff(Jianfeng) Ren" data-zh="任建峰 博士">任建峰 博士</h2>
+                </a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link" data-en="Home" data-zh="首页">首页</a>
+                <a href="about.html" class="nav-link" data-en="About" data-zh="关于我">关于我</a>
+                <a href="lectures.html" class="nav-link" data-en="AI Lectures" data-zh="AI系列讲座">AI系列讲座</a>
+                <a href="consulting.html" class="nav-link" data-en="AI Management Consulting" data-zh="AI管理咨询">AI管理咨询</a>
+                <a href="projects.html" class="nav-link" data-en="AI Solutions" data-zh="AI 创新项目">AI 创新项目</a>
+                <a href="contact.html" class="nav-link active" data-en="Contact" data-zh="联系方式">联系方式</a>
+            </div>
+            <div class="nav-toggle">
+                <button id="lang-toggle" class="lang-btn">EN</button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title" data-en="Contact & Booking" data-zh="联系方式">联系方式</h1>
+            <p class="page-subtitle" data-en="Let's Start a Conversation" data-zh="让我们开始对话">让我们开始对话</p>
+        </div>
+    </section>
+
+    <!-- Contact Content -->
+    <section class="content-section">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h2 data-en="Get In Touch" data-zh="联系我">联系我</h2>
+                    <p data-en="Ready to transform your AI strategy? Let's discuss how I can help your organization leverage AI technology for competitive advantage." data-zh="准备转型您的AI战略了吗？让我们讨论如何帮助您的组织利用AI技术获得竞争优势。">准备转型您的AI战略了吗？让我们讨论如何帮助您的组织利用AI技术获得竞争优势。</p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3 data-en="Email" data-zh="邮箱">邮箱</h3>
+                                <p>jianfengren.sd@gmail.com</p>
+                                <span data-en="Response within 24 hours" data-zh="24小时内回复">24小时内回复</span>
+                            </div>
+                        </div>
+                        
+                        
+                        <div class="contact-method">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h3 data-en="Location" data-zh="位置">位置</h3>
+                                <p data-en="San Diego, California" data-zh="加利福尼亚州圣地亚哥">加利福尼亚州圣地亚哥</p>
+                                <span data-en="Available for local meetings" data-zh="可安排本地会议">可安排本地会议</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <h3 data-en="Connect With Me" data-zh="与我联系">与我联系</h3>
+                        <div class="social-icons">
+                            <a href="https://www.linkedin.com/in/jeff-jianfeng-ren-16159510/" class="social-link" target="_blank">
+                                <i class="fab fa-linkedin"></i>
+                                <span data-en="LinkedIn" data-zh="LinkedIn">LinkedIn</span>
+                            </a>
+                            <a href="https://github.com/JeffRen1977" class="social-link" target="_blank">
+                                <i class="fab fa-github"></i>
+                                <span data-en="GitHub" data-zh="GitHub">GitHub</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="booking-form">
+                    <h2 data-en="Book a Consultation" data-zh="预约咨询">预约咨询</h2>
+                    <p data-en="Fill out the form below to schedule a consultation or discuss your specific needs" data-zh="填写下面的表格来安排咨询或讨论您的具体需求">填写下面的表格来安排咨询或讨论您的具体需求</p>
+                    
+                    <form class="form" id="contactForm">
+                        <input type="hidden" name="_next" value="contact.html?success=true">
+                        <input type="hidden" name="_subject" value="新咨询请求 - Dr. Jianfeng Ren 网站">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label data-en="Service Type" data-zh="服务类型">服务类型 *</label>
+                                <select name="service" required>
+                                    <option value="" data-en="Select a service" data-zh="选择服务">选择服务</option>
+                                    <option value="ai-strategy" data-en="AI Strategy Planning & CTO Consulting" data-zh="AI战略规划与CTO咨询">AI战略规划与CTO咨询</option>
+                                    <option value="lectures" data-en="Core Technical Lecture Booking (6 Series)" data-zh="核心技术讲座预约（6大系列）">核心技术讲座预约（6大系列）</option>
+                                    <option value="ai-projects" data-en="AI Innovation Project Implementation" data-zh="AI创新项目实战">AI创新项目实战</option>
+                                    <option value="project-guidance" data-en="Embedded AI/Computer Vision Project Guidance" data-zh="嵌入式AI/计算机视觉项目指导">嵌入式AI/计算机视觉项目指导</option>
+                                    <option value="custom" data-en="Custom Consultation" data-zh="定制咨询">定制咨询</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label data-en="Organization Type" data-zh="机构类型">机构类型</label>
+                                <select name="organization_type">
+                                    <option value="" data-en="Select organization type" data-zh="选择机构类型">选择机构类型</option>
+                                    <option value="university" data-en="University/Educational Institution" data-zh="大学/教育机构">大学/教育机构</option>
+                                    <option value="enterprise" data-en="Enterprise/Corporation" data-zh="企业/公司">企业/公司</option>
+                                    <option value="startup" data-en="Startup" data-zh="初创公司">初创公司</option>
+                                    <option value="government" data-en="Government Agency" data-zh="政府机构">政府机构</option>
+                                    <option value="other" data-en="Other" data-zh="其他">其他</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label data-en="Name" data-zh="姓名">姓名 *</label>
+                                <input type="text" name="name" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label data-en="Email" data-zh="邮箱">邮箱 *</label>
+                                <input type="email" name="email" required>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label data-en="Organization" data-zh="机构">机构</label>
+                                <input type="text" name="organization">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label data-en="Phone" data-zh="电话">电话</label>
+                                <input type="tel" name="phone">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label data-en="Preferred Contact Method" data-zh="首选联系方式">首选联系方式</label>
+                            <select name="contact_method">
+                                <option value="email" data-en="Email" data-zh="邮箱">邮箱</option>
+                                <option value="phone" data-en="Phone Call" data-zh="电话">电话</option>
+                                <option value="video" data-en="Video Call" data-zh="视频通话">视频通话</option>
+                                <option value="meeting" data-en="In-person Meeting" data-zh="面对面会议">面对面会议</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label data-en="Timeline" data-zh="时间安排">时间安排</label>
+                            <select name="timeline">
+                                <option value="" data-en="Select timeline" data-zh="选择时间安排">选择时间安排</option>
+                                <option value="urgent" data-en="Within 1 week" data-zh="1周内">1周内</option>
+                                <option value="soon" data-en="Within 1 month" data-zh="1个月内">1个月内</option>
+                                <option value="flexible" data-en="Flexible timing" data-zh="时间灵活">时间灵活</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label data-en="Message" data-zh="留言">留言</label>
+                            <textarea name="message" rows="5" placeholder="Please describe your specific needs, goals, or questions..."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn" data-en="Submit Request" data-zh="提交请求">提交请求</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="content-section services-section">
+        <div class="container">
+            <h2 data-en="Available Services" data-zh="可用服务">可用服务</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chalkboard-teacher"></i>
+                    </div>
+                    <h3 data-en="AI Series Lectures" data-zh="AI系列讲座">AI系列讲座</h3>
+                    <p data-en="Five comprehensive AI lecture series for universities and enterprises" data-zh="面向大学和企业的五大AI系列讲座">面向大学和企业的五大AI系列讲座</p>
+                    <ul>
+                        <li data-en="Engineer Interview Guide" data-zh="工程师面试指南">工程师面试指南</li>
+                        <li data-en="Autonomous Driving AI" data-zh="自动驾驶AI">自动驾驶AI</li>
+                        <li data-en="Computational Imaging" data-zh="计算影像">计算影像</li>
+                        <li data-en="AI Era CTO Management" data-zh="AI时代CTO管理">AI时代CTO管理</li>
+                        <li data-en="AI Agent Development" data-zh="AI代理开发">AI代理开发</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-handshake"></i>
+                    </div>
+                    <h3 data-en="Strategic Consulting" data-zh="战略咨询">战略咨询</h3>
+                    <p data-en="AI strategy planning, CTO consulting, and technical team training" data-zh="AI战略规划、CTO咨询和技术团队培训">AI战略规划、CTO咨询和技术团队培训</p>
+                    <ul>
+                        <li data-en="AI Technology Roadmap" data-zh="AI技术路线图">AI技术路线图</li>
+                        <li data-en="CTO Leadership Guidance" data-zh="CTO领导指导">CTO领导指导</li>
+                        <li data-en="Team Training Programs" data-zh="团队培训项目">团队培训项目</li>
+                        <li data-en="Product Implementation" data-zh="产品实施">产品实施</li>
+                    </ul>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 data-en="Technical Development" data-zh="技术开发">技术开发</h3>
+                    <p data-en="Custom AI agent development and technical project guidance" data-zh="定制AI代理开发和技术项目指导">定制AI代理开发和技术项目指导</p>
+                    <ul>
+                        <li data-en="AI Agent Architecture" data-zh="AI代理架构">AI代理架构</li>
+                        <li data-en="Computer Vision Projects" data-zh="计算机视觉项目">计算机视觉项目</li>
+                        <li data-en="Mobile AI Optimization" data-zh="移动AI优化">移动AI优化</li>
+                        <li data-en="System Integration" data-zh="系统集成">系统集成</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-en="Dr. Jeff(Jianfeng) Ren" data-zh="任建峰 博士">任建峰 博士</h3>
+                    <p data-en="AI Technology Leader & Strategic Consultant" data-zh="AI技术领导者与战略顾问">AI技术领导者与战略顾问</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Quick Links" data-zh="快速链接">快速链接</h4>
+                    <ul>
+                        <li><a href="about.html" data-en="About" data-zh="关于我">关于我</a></li>
+                        <li><a href="lectures.html" data-en="AI Lectures" data-zh="AI系列讲座">AI系列讲座</a></li>
+                        <li><a href="projects.html" data-en="Projects" data-zh="项目">项目</a></li>
+                        <li><a href="contact.html" data-en="Contact" data-zh="联系">联系</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Contact Info" data-zh="联系信息">联系信息</h4>
+                    <p><i class="fas fa-envelope"></i> jianfengren.sd@gmail.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Dr. Jianfeng Ren. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

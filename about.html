@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>关于我 - 任建峰博士</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <h2 data-en="Dr. Jeff(Jianfeng) Ren" data-zh="任建峰 博士">任建峰 博士</h2>
+                </a>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link" data-en="Home" data-zh="首页">首页</a>
+                <a href="about.html" class="nav-link active" data-en="About" data-zh="关于我">关于我</a>
+                <a href="lectures.html" class="nav-link" data-en="AI Lectures" data-zh="AI系列讲座">AI系列讲座</a>
+                <a href="consulting.html" class="nav-link" data-en="AI Management Consulting" data-zh="AI管理咨询">AI管理咨询</a>
+                <a href="projects.html" class="nav-link" data-en="AI Solutions" data-zh="AI 创新项目">AI 创新项目</a>
+                <a href="contact.html" class="nav-link" data-en="Contact" data-zh="联系方式">联系方式</a>
+            </div>
+            <div class="nav-toggle">
+                <button id="lang-toggle" class="lang-btn">EN</button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title" data-en="About Dr. Jianfeng Ren" data-zh="关于任建峰博士">关于任建峰博士</h1>
+            <p class="page-subtitle" data-en="Technology Leader & AI Strategist" data-zh="技术领导者与AI战略家">技术领导者与AI战略家</p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="content-section">
+        <div class="container">
+            <div class="about-tabs">
+                <button class="tab-btn active" data-tab="education" data-en="Education" data-zh="教育背景">教育背景</button>
+                <button class="tab-btn" data-tab="experience" data-en="Experience" data-zh="职业经验">职业经验</button>
+                <button class="tab-btn" data-tab="expertise" data-en="Expertise" data-zh="核心竞争力">核心竞争力</button>
+                <button class="tab-btn" data-tab="publications" data-en="Publications" data-zh="著作与专利">著作与专利</button>
+            </div>
+            
+            <div class="tab-content">
+                <div class="tab-panel active" id="education">
+                    <h2 data-en="Academic Depth & Continuous Learning" data-zh="学术深度与持续学习">学术深度与持续学习</h2>
+                    <div class="education-grid">
+                        <div class="education-item">
+                            <div class="education-icon">
+                                <i class="fas fa-graduation-cap"></i>
+                            </div>
+                            <div class="education-content">
+                                <div class="education-degree">Ph.D. Electrical Engineering</div>
+                                <div class="education-school">UT Dallas, USA (05/2009)</div>
+                                <div class="education-focus" data-en="Research Focus: Real-time H.264 Video Encoding Optimization & Mobile Augmented Reality" data-zh="研究方向：实时H.264视频编码优化与移动增强现实">研究方向：实时H.264视频编码优化与移动增强现实</div>
+                            </div>
+                        </div>
+                        
+                        <div class="education-item">
+                            <div class="education-icon">
+                                <i class="fas fa-university"></i>
+                            </div>
+                            <div class="education-content">
+                                <div class="education-degree">Ph.D. Electrical Engineering</div>
+                                <div class="education-school">西北工业大学, PR China (07/2005)</div>
+                                <div class="education-focus" data-en="Advanced Signal Processing & Communication Systems" data-zh="高级信号处理与通信系统">高级信号处理与通信系统</div>
+                            </div>
+                        </div>
+                        
+                        <div class="education-item">
+                            <div class="education-icon">
+                                <i class="fas fa-certificate"></i>
+                            </div>
+                            <div class="education-content">
+                                <div class="education-degree">MIT CTO Program</div>
+                                <div class="education-school">07/2024 - 07/2025</div>
+                                <div class="education-focus" data-en="Advanced Training in Technology Leadership" data-zh="前沿培训：技术领导力">前沿培训：技术领导力</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-panel" id="experience">
+                    <h2 data-en="Technical Leadership Trajectory (20+ Years)" data-zh="技术领导力轨迹 (20+ 年)">技术领导力轨迹 (20+ 年)</h2>
+                    <div class="experience-timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker">
+                                <div class="timeline-dot"></div>
+                            </div>
+                            <div class="timeline-content">
+                                <div class="timeline-period">2019 - Present</div>
+                                <div class="timeline-company">Google</div>
+                                <div class="timeline-role" data-en="Software Engineering Manager" data-zh="软件工程经理">软件工程经理</div>
+                                <div class="timeline-description" data-en="Leading computational imaging team (Pixel flagship models)" data-zh="领导计算影像团队 (Pixel 旗舰机型)">领导计算影像团队 (Pixel 旗舰机型)</div>
+                                <ul class="timeline-achievements">
+                                    <li data-en="Led team of 15+ engineers developing next-generation camera technologies" data-zh="领导15+工程师团队开发下一代相机技术">领导15+工程师团队开发下一代相机技术</li>
+                                    <li data-en="Delivered 3 major Pixel camera features with significant user impact" data-zh="交付3个主要Pixel相机功能，产生重大用户影响">交付3个主要Pixel相机功能，产生重大用户影响</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-marker">
+                                <div class="timeline-dot"></div>
+                            </div>
+                            <div class="timeline-content">
+                                <div class="timeline-period">2016 - 2019</div>
+                                <div class="timeline-company">Huawei R&D</div>
+                                <div class="timeline-role" data-en="Principal Engineer/Algorithm Lead" data-zh="首席工程师/算法领导">首席工程师/算法领导</div>
+                                <div class="timeline-description" data-en="Responsible for HDR video processing, ISP zoom algorithms, and optimizing deep learning models on mobile devices" data-zh="负责HDR视频处理、ISP变焦算法，并优化移动设备上的深度学习模型">负责HDR视频处理、ISP变焦算法，并优化移动设备上的深度学习模型</div>
+                                <ul class="timeline-achievements">
+                                    <li data-en="Developed breakthrough HDR video processing algorithms" data-zh="开发突破性HDR视频处理算法">开发突破性HDR视频处理算法</li>
+                                    <li data-en="Optimized deep learning models for mobile deployment" data-zh="优化深度学习模型用于移动部署">优化深度学习模型用于移动部署</li>
+                                    <li data-en="Led cross-functional teams across multiple product lines" data-zh="领导跨职能团队跨越多个产品线">领导跨职能团队跨越多个产品线</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="timeline-item">
+                            <div class="timeline-marker">
+                                <div class="timeline-dot"></div>
+                            </div>
+                            <div class="timeline-content">
+                                <div class="timeline-period">2009 - 2016</div>
+                                <div class="timeline-company">Qualcomm</div>
+                                <div class="timeline-role" data-en="Senior Engineer" data-zh="高级工程师">高级工程师</div>
+                                <div class="timeline-description" data-en="Focus Areas: IP Camera, ADAS (traffic sign detection), and heterogeneous computing architecture" data-zh="专注领域：IP Camera、ADAS（交通标志检测）和异构计算架构">专注领域：IP Camera、ADAS（交通标志检测）和异构计算架构</div>
+                                <ul class="timeline-achievements">
+                                    <li data-en="Developed computer vision algorithms for autonomous driving" data-zh="开发自动驾驶计算机视觉算法">开发自动驾驶计算机视觉算法</li>
+                                    <li data-en="Designed heterogeneous computing architectures" data-zh="设计异构计算架构">设计异构计算架构</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-panel" id="expertise">
+                    <h2 data-en="T-Shaped Talent Expertise" data-zh="T型人才专长">T型人才专长</h2>
+                    <div class="expertise-grid">
+                        <div class="expertise-category">
+                            <div class="expertise-header">
+                                <i class="fas fa-code"></i>
+                                <h3 data-en="Deep Technical Skills" data-zh="深度技术">深度技术</h3>
+                            </div>
+                            <ul class="expertise-list">
+                                <li data-en="Computational Photography/Imaging Systems" data-zh="计算摄影/影像系统">计算摄影/影像系统</li>
+                                <li data-en="Deep Learning Frameworks (TensorFlow/PyTorch)" data-zh="深度学习框架 (TensorFlow/PyTorch)">深度学习框架 (TensorFlow/PyTorch)</li>
+                                <li data-en="Autonomous Driving Algorithms & Chip Design" data-zh="自动驾驶算法与芯片设计">自动驾驶算法与芯片设计</li>
+                                <li data-en="Computer Vision & Image Processing" data-zh="计算机视觉与图像处理">计算机视觉与图像处理</li>
+                                <li data-en="Real-time Systems & Optimization" data-zh="实时系统与优化">实时系统与优化</li>
+                            </ul>
+                        </div>
+                        
+                        <div class="expertise-category">
+                            <div class="expertise-header">
+                                <i class="fas fa-users"></i>
+                                <h3 data-en="Broad Management Skills" data-zh="广度管理">广度管理</h3>
+                            </div>
+                            <ul class="expertise-list">
+                                <li data-en="Technical Leadership & Team Management" data-zh="技术领导与团队管理">技术领导与团队管理</li>
+                                <li data-en="AI Strategy Planning" data-zh="AI战略规划">AI战略规划</li>
+                                <li data-en="Cross-functional Collaboration" data-zh="跨职能协作">跨职能协作</li>
+                                <li data-en="Technology Roadmap Development" data-zh="技术路线图开发">技术路线图开发</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="skills-summary">
+                        <h3 data-en="Key Achievements" data-zh="主要成就">主要成就</h3>
+                        <div class="achievements-grid">
+                            
+                            <div class="achievement-card">
+                                <div class="achievement-icon">
+                                    <i class="fas fa-users-cog"></i>
+                                </div>
+                                <div class="achievement-content">
+                                    <h4 data-en="Team Leadership" data-zh="团队领导">团队领导</h4>
+                                    <p data-en="Led teams of 15+ engineers across multiple technology companies" data-zh="在多家科技公司领导15+工程师团队">在多家科技公司领导15+工程师团队</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="tab-panel" id="publications">
+                    <h2 data-en="Publications & Intellectual Property" data-zh="著作与知识产权">著作与知识产权</h2>
+                    
+                    <!-- Books Section -->
+                    <div class="publications-subsection">
+                        <h3 data-en="My Four Technical Books" data-zh="我的四部技术著作">我的四部技术著作</h3>
+                        <p data-en="Comprehensive technical books covering autonomous driving algorithms and Python engineering interviews" data-zh="涵盖自动驾驶算法和Python工程师面试的综合技术书籍">涵盖自动驾驶算法和Python工程师面试的综合技术书籍</p>
+                        
+                        <div class="books-grid">
+                            <div class="book-card">
+                                <div class="book-cover">
+                                    <img src="images/book-covers/autonomous-driving-algorithms.jpg" alt="自动驾驶算法与芯片设计" class="book-cover-image">
+                                </div>
+                                <div class="book-content">
+                                    <h4 data-en="Algorithm and Chip Design for Autonomous Driving" data-zh="《自动驾驶算法与芯片设计》">《自动驾驶算法与芯片设计》</h4>
+                                    <p data-en="Comprehensive guide to autonomous driving algorithms, computer vision, and chip design optimization" data-zh="自动驾驶算法、计算机视觉和芯片设计优化的综合指南">自动驾驶算法、计算机视觉和芯片设计优化的综合指南</p>
+                                    <div class="book-details">
+                                        <span class="book-topic" data-en="Autonomous Driving" data-zh="自动驾驶">自动驾驶</span>
+                                        <span class="book-level" data-en="Advanced" data-zh="高级">高级</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="book-card">
+                                <div class="book-cover">
+                                    <img src="images/book-covers/python-interview-guide.jpg" alt="硅谷Python工程师面试指南" class="book-cover-image">
+                                </div>
+                                <div class="book-content">
+                                    <h4 data-en="Silicon Valley Python Engineer Interview Guide" data-zh="《硅谷Python工程师面试指南》">《硅谷Python工程师面试指南》</h4>
+                                    <p data-en="Complete guide to Python engineering interviews, data structures, algorithms, and system design" data-zh="Python工程师面试、数据结构、算法和系统设计的完整指南">Python工程师面试、数据结构、算法和系统设计的完整指南</p>
+                                    <div class="book-details">
+                                        <span class="book-topic" data-en="Python Programming" data-zh="Python编程">Python编程</span>
+                                        <span class="book-level" data-en="Intermediate" data-zh="中级">中级</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="book-card">
+                                <div class="book-cover">
+                                    <i class="fas fa-camera"></i>
+                                </div>
+                                <div class="book-content">
+                                    <h4 data-en="Mobile Computational Photography" data-zh="《移动计算摄影》">《移动计算摄影》</h4>
+                                    <p data-en="Comprehensive guide to mobile computational photography techniques and implementations" data-zh="移动计算摄影技术和实施的综合指南">移动计算摄影技术和实施的综合指南</p>
+                                    <div class="book-details">
+                                        <span class="book-topic" data-en="Computational Photography" data-zh="计算摄影">计算摄影</span>
+                                        <span class="book-level coming-soon" data-en="Coming Soon" data-zh="将要发表">将要发表</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="book-card">
+                                <div class="book-cover">
+                                    <i class="fas fa-user-tie"></i>
+                                </div>
+                                <div class="book-content">
+                                    <h4 data-en="The AI Era CTO" data-zh="《AI时代的CTO》">《AI时代的CTO》</h4>
+                                    <p data-en="Strategic leadership guide for CTOs in the AI era, covering technology strategy and organizational transformation" data-zh="AI时代CTO的战略领导指南，涵盖技术战略和组织转型">AI时代CTO的战略领导指南，涵盖技术战略和组织转型</p>
+                                    <div class="book-details">
+                                        <span class="book-topic" data-en="Leadership" data-zh="领导力">领导力</span>
+                                        <span class="book-level coming-soon" data-en="Coming Soon" data-zh="将要发表">将要发表</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Intellectual Property Section -->
+                    <div class="publications-subsection">
+                        <h3 data-en="Patent Innovation Record" data-zh="知识产权">知识产权</h3>
+                        <p data-en="Extensive patent portfolio covering imaging, computational photography, and machine learning technologies" data-zh="涵盖影像、计算摄影和机器学习技术的广泛专利组合">涵盖影像、计算摄影和机器学习技术的广泛专利组合</p>
+                        
+                        <div class="patent-stats">
+                            <div class="patent-stat">
+                                <div class="patent-number">30+</div>
+                                <div class="patent-text" data-en="Intellectual Property" data-zh="知识产权">知识产权</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content">
+                <h2 data-en="Ready to Work Together?" data-zh="准备一起合作了吗？">准备一起合作了吗？</h2>
+                <p data-en="Let's discuss how my experience can benefit your organization's AI initiatives." data-zh="让我们讨论我的经验如何为您的组织AI计划带来价值。">让我们讨论我的经验如何为您的组织AI计划带来价值。</p>
+                <a href="contact.html" class="cta-button primary" data-en="Get In Touch" data-zh="联系我">联系我</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-en="Dr. Jeff(Jianfeng) Ren" data-zh="任建峰 博士">任建峰 博士</h3>
+                    <p data-en="AI Technology Leader & Strategic Consultant" data-zh="AI技术领导者与战略顾问">AI技术领导者与战略顾问</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Quick Links" data-zh="快速链接">快速链接</h4>
+                    <ul>
+                        <li><a href="about.html" data-en="About" data-zh="关于我">关于我</a></li>
+                        <li><a href="lectures.html" data-en="AI Lectures" data-zh="AI系列讲座">AI系列讲座</a></li>
+                        <li><a href="projects.html" data-en="Projects" data-zh="项目">项目</a></li>
+                        <li><a href="contact.html" data-en="Contact" data-zh="联系">联系</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-en="Contact Info" data-zh="联系信息">联系信息</h4>
+                    <p><i class="fas fa-envelope"></i> jianfengren.sd@gmail.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Dr. Jianfeng Ren. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
