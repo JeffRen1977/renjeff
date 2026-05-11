@@ -1437,6 +1437,26 @@ body {
     margin-bottom: 2rem;
 }
 
+.publications-section h3.patent-portfolio-heading {
+    text-align: center;
+    margin-top: 2.5rem;
+    margin-bottom: 0.75rem;
+    font-size: 1.5rem;
+    color: #1e293b;
+    font-weight: 600;
+}
+
+.publications-section p.patent-portfolio-intro {
+    text-align: left;
+    color: #64748b;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    max-width: 900px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 1.5rem;
+}
+
 .books-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -1547,6 +1567,88 @@ body {
 .patent-text {
     color: #64748b;
     font-weight: 500;
+}
+
+.patent-table-wrapper {
+    overflow-x: auto;
+    margin-top: 1.5rem;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+    background: white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.patent-portfolio-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.82rem;
+    line-height: 1.45;
+}
+
+.patent-portfolio-table th,
+.patent-portfolio-table td {
+    padding: 0.65rem 0.75rem;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.patent-portfolio-table thead th {
+    background: #f8fafc;
+    color: #334155;
+    font-weight: 600;
+    white-space: nowrap;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.patent-portfolio-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.patent-portfolio-table tbody tr:hover td {
+    background: #f8fafc;
+}
+
+.patent-portfolio-table .col-title {
+    min-width: 200px;
+    max-width: 320px;
+}
+
+.patent-portfolio-table .col-inventors {
+    min-width: 220px;
+    max-width: 380px;
+}
+
+.patent-portfolio-table .patent-num-link {
+    color: #2563eb;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.patent-portfolio-table .patent-num-link:hover {
+    text-decoration: underline;
+}
+
+.patent-portfolio-table .patent-inventor-highlight {
+    font-weight: 600;
+    color: #1e40af;
+    background: #dbeafe;
+    padding: 0.12em 0.35em;
+    border-radius: 4px;
+    white-space: nowrap;
+}
+
+.patent-type-grant {
+    color: #059669;
+    font-weight: 600;
+}
+
+.patent-type-app {
+    color: #d97706;
+    font-weight: 600;
 }
 
 .patent-categories {
@@ -2259,6 +2361,15 @@ body {
     
     .patent-stats {
         gap: 2rem;
+    }
+
+    .patent-portfolio-table {
+        font-size: 0.75rem;
+    }
+
+    .patent-portfolio-table th,
+    .patent-portfolio-table td {
+        padding: 0.5rem 0.45rem;
     }
     
     .patent-categories {
